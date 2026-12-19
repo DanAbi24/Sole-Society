@@ -68,7 +68,7 @@ async function boot(){
 function texture(){
  const source=selected;
  canvas.style.opacity=0;$('#poster').style.visibility='visible';
- if(!paint)return;
+ if(!paint||!source.model)return;
  const image=new Image();
  image.onload=()=>{
   if(source!==selected)return;

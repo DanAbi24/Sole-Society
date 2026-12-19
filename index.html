@@ -3,24 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sole Society — Shift 01</title>
-<meta name="description" content="Explore Shift 01 in three colourways, rotate the sneaker in 3D and try the Sole Society shopping demo.">
+<title>Sole Society — Footwear</title>
+<meta name="description" content="Browse sneakers, sport shoes and heels. Explore Shift 01 in 3D and try the demo checkout.">
 <link rel="preload" as="image" href="street-view.webp">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=shop3">
 </head>
 <body>
 <header>
-<a class="brand" href="#top">SOLE<span>SOCIETY</span></a>
+<a class="brand" href="#collection">SOLE<span>SOCIETY</span></a>
 <nav><a href="#collection">Collection</a><button id="guide">Size guide</button></nav>
 <div class="tools"><button id="saved">Saved (0)</button><button id="bag">Bag (0)</button></div>
 </header>
 <main id="top">
-<section class="studio">
+<a id="backShop" hidden href="#collection">‹ &nbsp; All shoes</a><section class="studio" hidden>
 <div class="stage">
 <div class="word" aria-hidden="true">STREET</div>
 <div class="shadow"></div>
 <div class="product"><img id="poster" alt="Black sneaker with red stripes" src="street-view.webp"><canvas tabindex="0" aria-label="Rotate sneaker with arrow keys or drag"></canvas></div>
-<div class="controls"><button id="turn">360° Spin</button><span id="hint">Drag to rotate</span><button id="reset">Reset view</button></div>
+<div class="views" hidden><button id="side">Side view</button><button id="front">Front view</button></div><div class="controls"><button id="turn">360° Spin</button><span id="hint">Drag to rotate</span><button id="reset">Reset view</button></div>
 </div>
 <div class="buy">
 <small>UNISEX / LOW TOP</small>
@@ -36,13 +36,14 @@
 </div>
 </section>
 <section id="collection">
-<small>SHIFT 01 / COLLECTION</small>
-<div class="row"><h2>All colourways</h2><select aria-label="Filter by colour" id="filter"><option value="">All colours</option><option>Black</option><option>Pink</option><option>Blue</option></select></div>
+<div class="mast"><h1>Shop all<span>.</span></h1><label><input type="search" id="search" placeholder="Search shoes" aria-label="Search shoes"></label></div>
+<div class="browse"><div id="categories"></div><select id="sort" aria-label="Sort shoes"><option value="featured">Featured</option><option value="low">Price · Low to high</option><option value="high">Price · High to low</option></select></div>
+<div id="results" role="status"></div>
 <div id="grid"></div>
 </section>
 </main>
 <footer>SOLE SOCIETY · A storefront demo by Daniel Abi <a href="https://danabi24.github.io/Abi-Daniel/">Portfolio</a>
-<p>3D sneaker and rendered views adapted from <a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/MaterialsVariantsShoe">Materials Variants Shoe</a> © Shopify 2021 · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p></footer>
+<p>Additional product photography via <a href="https://dummyjson.com/">DummyJSON</a>. 3D sneaker and rendered views adapted from <a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/MaterialsVariantsShoe">Materials Variants Shoe</a> © Shopify 2021 · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p></footer>
 <dialog><div class="row"><h2 id="title"></h2><button id="close" aria-label="Close">×</button></div><div id="body"></div></dialog>
-<script src="viewer.js?v=2"></script><script src="store.js"></script>
+<script src="viewer.js?v=shop3"></script><script src="store.js?v=shop3"></script>
 </body></html>

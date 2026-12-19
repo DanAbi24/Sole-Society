@@ -67,3 +67,40 @@ header{height:65px;gap:10px}.tools{gap:12px}.brand{font-size:20px}nav{display:no
  .controls{bottom:16px}
 }
 @media(max-width:900px){.product{width:92%;margin-top:0}.controls{bottom:10px}}
+
+[hidden]{display:none!important}
+#collection{padding:3vw 5% 6vw}
+.mast,.browse,#categories,.views{display:flex;align-items:center;gap:10px}
+.mast,.browse{justify-content:space-between}
+.mast h1{font:900 clamp(68px,8vw,136px)/1 'Barlow Condensed',Impact,sans-serif;text-transform:uppercase;letter-spacing:-.035em}
+.mast h1 span,.wish[aria-pressed=true]{color:#df2939}
+#search,select{font:inherit;border-radius:32px;background:transparent;border:1px solid #d6d3cc;padding:12px 18px;font-size:14px;max-width:100%}
+#categories{flex-wrap:wrap}
+#categories button,.views button{border:1px solid #d5d3ce;padding:10px 18px;font-size:14px;border-radius:33px}
+#categories [aria-pressed=true],.views [aria-pressed=true]{background:#181817;color:white;border-color:#181817}
+.browse{margin:22px 0 16px}
+#results,.tile p{font-size:14px;color:#6c6964}
+#grid{margin-top:18px;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 18px}
+article{position:relative}
+.tile{width:100%}
+.pic{position:relative;background:var(--paper);border-radius:13px;overflow:hidden;aspect-ratio:1.06;margin-bottom:14px;display:grid;place-items:center}
+.pic small{position:absolute;top:14px;left:14px;letter-spacing:0;background:#fff9;border-radius:12px;padding:3px 9px}
+.pic img{width:100%;height:100%;position:absolute;object-fit:contain;margin:0;background:transparent}
+.tile:hover img{transform:scale(1.1) rotate(-5deg)}
+.tile .row{gap:7px;align-items:baseline;flex-wrap:wrap}
+.tile .row span{font-size:14px}
+.tile p{margin-top:4px}
+.wish{position:absolute;top:10px;right:10px;background:#fff9;width:36px;height:36px;border-radius:50%;font:23px Arial}
+#backShop{display:inline-block;margin:15px 5%}
+.photo .controls,.photo .word,.photo .shadow,.photo canvas{display:none!important}
+.photo .product{transform:none;height:82%;margin:0}
+.views{position:absolute;bottom:18px}
+@media(max-width:1050px){#grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){
+.mast,.browse{align-items:stretch;flex-direction:column}
+#collection{padding-top:20px}#search{width:100%}#categories{gap:6px}
+#categories button{padding:9px 12px;font-size:13px}
+#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 10px}
+.pic{aspect-ratio:.88}.tile .row{flex-direction:column;font-size:15px;gap:2px}.tile p{font-size:12px}
+.wish{width:30px;height:30px;top:6px;right:6px}.pic small{left:6px;top:9px}
+}
