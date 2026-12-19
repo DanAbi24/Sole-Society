@@ -27,7 +27,8 @@ async function boot(){
  }
  void main(){
   vec3 p=rotate(position);
-  gl_Position=vec4(p.x*.89,p.y*1.42,-p.z*.6,1.);
+  float fit=1.-.36*abs(sin(view.x)*sin(view.y));
+  gl_Position=vec4(p.x*.82*fit,p.y*1.312*fit,-p.z*.6,1.);
   tex=uv;
   lighting=.77+.4*max(0.,dot(rotate(normal),normalize(vec3(-.35,.78,.48))));
  }`);

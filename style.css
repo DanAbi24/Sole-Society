@@ -15,7 +15,7 @@ header{height:82px;padding:0 5%;background:#fcfbf8;border-bottom:1px solid #dedd
 #bag:hover,.cta:hover{background:var(--accent);color:white}
 .studio{display:grid;grid-template-columns:62% 38%;min-height:calc(100svh - 82px)}
 .stage{position:relative;isolation:isolate;overflow:hidden;display:grid;place-items:center;background:radial-gradient(ellipse at 55% 28%,#fff9,transparent 68%),var(--paper);transition:background-color .5s}
-.word{position:absolute;top:6%;font:900 23vw/.95 'Barlow Condensed',Impact,sans-serif;letter-spacing:-.05em;color:var(--accent);opacity:.88;transform:scaleX(.88);user-select:none}
+.word{position:absolute;top:6%;font:900 20vw/.95 'Barlow Condensed',Impact,sans-serif;letter-spacing:0;color:var(--accent);opacity:.88;transform:scaleX(.88);user-select:none}
 .product{position:relative;width:97%;aspect-ratio:1.6;transform:rotate(-14deg);margin-top:8%}
 .product>*{width:100%;height:100%;position:absolute;inset:0;display:block;object-fit:contain;user-select:none}
 canvas{cursor:grab;touch-action:none}canvas:active{cursor:grabbing}
@@ -54,9 +54,16 @@ dialog h2{font-size:34px}.item{border-bottom:1px solid #ddd;padding:18px 0;gap:1
 .qty button{padding:4px 10px;margin:8px 5px}
 dialog .cta{margin-top:22px}dialog .row{margin:12px 0}
 @media(max-width:900px){
-.studio{display:block}.stage{height:clamp(350px,78vw,610px)}.product{max-width:780px;margin-top:3%}.word{font-size:35vw;top:5%}
+.studio{display:block}.stage{height:clamp(350px,78vw,610px)}.product{max-width:780px;margin-top:3%}.word{font-size:31vw;top:5%}
 .buy{padding:35px 6%}.controls{bottom:13px;gap:5px;font-size:12px}.controls button{padding:8px 12px}
 header{height:65px;gap:10px}.tools{gap:12px}.brand{font-size:20px}nav{display:none}#bag{padding:9px 12px}
 #grid{grid-template-columns:1fr}.row{gap:8px}h2{font-size:30px}select{font-size:14px}dialog{padding:20px}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media(min-width:901px){
+ .stage{position:sticky;top:0;align-self:start;height:calc(100svh - 82px);min-height:445px}
+ .product{width:min(95%,calc(123svh - 120px));margin-top:3%}
+ .word{font-size:min(20vw,33svh);top:3%}
+ .controls{bottom:16px}
+}
+@media(max-width:900px){.product{width:92%;margin-top:0}.controls{bottom:10px}}
